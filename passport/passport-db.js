@@ -16,7 +16,6 @@ function getProps (profile) {
   props.email = profile.emails[0].value
   props.name = profile.displayName
   props.pic_url = profile.photos[0].value
-  props.type = profile._json.objectType
   return props
 }
 

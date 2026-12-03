@@ -8,7 +8,6 @@ const FingerPrintSchema = new Schema({
 
 const UserSchema = new Schema({
   id_google: { type: String, required: true, unique: true },
-  type: { type: String, required: false },
   name: { type: String, required: true },
   email: { type: String, required: true },
   pic_url: { type: String, required: true },
