@@ -69,7 +69,10 @@ Global JavaScript
   <script>
 
     window.console.logD = (message, color = '#888888') => {
+      // purposefully creates dead branches
       const config = 0;
+
+      // add collapsed tracing
       if (config === 0) {
         console.groupCollapsed(`%c${message}`, `color: ${color}`);
         console.trace(); 
